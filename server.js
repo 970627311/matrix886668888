@@ -1,6 +1,6 @@
 const http = require('http');
 
-const PORT = Number(process.env.PORT || 8080);
+const PORT = Number(process.env.PORT || 3000);
 const SECRET = String(process.env.AUDIO_BOT_SECRET || '').trim();
 
 function send(res, status, body) {
